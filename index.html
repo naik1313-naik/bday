@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Beautiful</title>
+    <meta
+      name="description"
+      content="A romantic 3D birthday website made with love."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-left" aria-hidden="true"></div>
+    <div class="ambient ambient-right" aria-hidden="true"></div>
+    <div class="sparkle-field" aria-hidden="true"></div>
+
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">for the girl who makes life feel softer</p>
+          <h1>Happy Birthday, Beautiful.</h1>
+          <p class="lede">
+            This little world is for you. A reminder that your smile changes
+            the mood of whole rooms, your heart makes ordinary days feel warm,
+            and you deserve a birthday that feels every bit as magical as you.
+          </p>
+
+          <div class="hero-actions">
+            <button
+              class="button button-primary"
+              id="openSurprise"
+              type="button"
+              aria-pressed="false"
+            >
+              Open your surprise
+            </button>
+            <a class="button button-secondary" href="#love-notes">Read my wish</a>
+          </div>
+
+          <div class="hero-promise">
+            <span>More laughter.</span>
+            <span>More love.</span>
+            <span>More moments that feel like home.</span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="scene-wrap">
+            <div class="scene" id="scene">
+              <div class="halo halo-one"></div>
+              <div class="halo halo-two"></div>
+              <div class="ring ring-one"></div>
+              <div class="ring ring-two"></div>
+              <div class="pedestal"></div>
+
+              <article
+                class="wish-capsule"
+                id="wishCapsule"
+                aria-live="polite"
+                role="button"
+                tabindex="0"
+                aria-label="Open birthday message"
+                aria-pressed="false"
+              >
+                <div class="wish-face wish-front">
+                  <p class="wish-label">Birthday Mode</p>
+                  <h2>One soft little surprise for my favorite person.</h2>
+                  <p class="wish-hint">Tap the card and let it open.</p>
+                </div>
+
+                <div class="wish-face wish-back">
+                  <p class="wish-label">My Wish For You</p>
+                  <p class="wish-message">
+                    May this year hold your hand gently, spoil you with joy,
+                    and bring you the kind of love, peace, and silly happiness
+                    that looks so perfect on you.
+                  </p>
+                </div>
+              </article>
+
+              <div class="floating floating-one">
+                <span></span>
+              </div>
+              <div class="floating floating-two">
+                <span></span>
+              </div>
+              <div class="floating floating-three">
+                <span></span>
+              </div>
+
+              <div class="confetti-cloud" id="confettiCloud" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes" id="love-notes">
+        <div class="section-copy">
+          <p class="section-tag">Why today glows brighter</p>
+          <h2>You make celebration look effortless.</h2>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <p class="note-number">01</p>
+            <h3>Your laugh is a reset button.</h3>
+            <p>
+              It turns stressful days into stories worth keeping and quiet
+              moments into the ones I replay the most.
+            </p>
+          </article>
+
+          <article class="note-card">
+            <p class="note-number">02</p>
+            <h3>Your voice makes me feel calm.</h3>
+            <p>
+              Not loud, not forced, just safe, bright, and the kind of real
+              that makes everything else feel easier.
+            </p>
+          </article>
+
+          <article class="note-card">
+            <p class="note-number">03</p>
+            <h3>You deserve beautiful things.</h3>
+            <p>
+              Sweet mornings, slow sunsets, spontaneous adventures, and every
+              tiny reminder that you are deeply cherished.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-panel">
+          <p class="section-tag">A birthday promise</p>
+          <h2>I will keep finding new ways to make you feel adored.</h2>
+          <p class="closing-text">
+            Today is your excuse to glow a little louder, dream a little bigger,
+            and let the world spoil you properly. I hope you feel loved in every
+            possible way.
+          </p>
+
+          <div class="closing-line">
+            <span>Happy Birthday, Cutie.</span>
+            <span class="closing-year" id="yearStamp"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
